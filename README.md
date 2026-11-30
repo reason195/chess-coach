@@ -59,7 +59,7 @@ provider) and leave the debug token unset.
 
 - Firebase web config lives in `src/ai/firebase-config.ts` (public client
   identifiers for project `chess-coach-7361f`, not secrets).
-- Cloud model: `VITE_CLOUD_MODEL` (default `gemini-2.5-flash`).
+- Cloud model: `VITE_CLOUD_MODEL` (default `gemini-3.8-flash`).
 
 ## Build
 
